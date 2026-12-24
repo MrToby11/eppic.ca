@@ -5,6 +5,7 @@
 var PLAYERS = [
   { username: "MrToby11", name: "Toby" },
   { username: "_I_Eat_Dirt_", name: "James" },
+  { username: ".Blackwidow66695", name: "Susanna" },
 ];
 
 (function () {
