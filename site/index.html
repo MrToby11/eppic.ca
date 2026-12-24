@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eppic SMP</title>
+  <meta name="description" content="The Eppic SMP: a private, family-friendly Minecraft survival server for Java and Bedrock players.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared header: keep identical on every page (only aria-current changes) -->
+  <header class="site-header">
+    <a class="brand" href="./">Eppic SMP</a>
+    <nav aria-label="Main">
+      <a href="./" aria-current="page">Home</a>
+      <a href="join">Join</a>
+      <a href="map">Map</a>
+      <a href="rules">Rules</a>
+      <a href="players">Players</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Welcome to the Eppic SMP</h1>
+    <p class="lead">Toby's private Minecraft survival server.</p>
+
+    <section id="server-status" class="card" data-state="checking" aria-live="polite">
+      <h2>Server status</h2>
+      <p class="status-line"><span class="status-dot" aria-hidden="true"></span><span data-status-text>Checking…</span></p>
+      <p class="muted" data-status-detail></p>
+      <p class="address-row">Address: <span class="address">play.eppic.ca</span></p>
+    </section>
+
+    <section class="card">
+      <h2>What is it?</h2>
+      <ul>
+        <li>This is a multiplayer Minecraft server created by Toby for cousins and their friends to play on.</li>
+        <li>You can join the server on Minecraft Java or Bedrock Edition.</li>
+        <li>This server is whitelisted. Only players I add to the whitelist can join.</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="join">How to join</a>
+        <a class="btn" href="rules">Read the rules</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Eppic SMP · Not affiliated with Mojang or Microsoft.
+  </footer>
+
+  <script src="js/status.js"></script>
+</body>
+</html>

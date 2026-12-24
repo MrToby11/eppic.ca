@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Players · Eppic SMP</title>
+  <meta name="description" content="Players on the Eppic SMP whitelist.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared header: keep identical on every page (only aria-current changes) -->
+  <header class="site-header">
+    <a class="brand" href="./">Eppic SMP</a>
+    <nav aria-label="Main">
+      <a href="./">Home</a>
+      <a href="join">Join</a>
+      <a href="map">Map</a>
+      <a href="rules">Rules</a>
+      <a href="players" aria-current="page">Players</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Players</h1>
+    <p class="lead">Everyone on the Eppic SMP whitelist.</p>
+    <p class="muted" id="player-count"></p>
+
+    <div class="table-wrap">
+      <table class="player-table">
+        <thead>
+          <tr><th scope="col">Username</th><th scope="col">Name</th></tr>
+        </thead>
+        <tbody id="player-list"></tbody>
+      </table>
+    </div>
+    <noscript><p class="callout">Turn on JavaScript to see the player list.</p></noscript>
+
+    <p>Not on the list yet? See <a href="join">how to join</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    Eppic SMP · Not affiliated with Mojang or Microsoft.
+  </footer>
+
+  <script src="js/players.js"></script>
+</body>
+</html>
